@@ -2,6 +2,9 @@ gamerule keep_inventory true
 gamerule immediate_respawn true
 gamerule spawn_mobs false
 
+scoreboard objectives add star_number dummy
+scoreboard objectives add stand_number dummy
+
 function lobby:cycle/clear_hook
 function lobby:cycle/ensure_nether_star
 
