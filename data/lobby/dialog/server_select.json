@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Server Selector",
+    "color": "gold",
+    "bold": true
+  },
+  "external_title": "Server Selector",
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Choose a server to join.",
+        "color": "gray"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "Kasomi",
+        "color": "green"
+      },
+      "tooltip": {
+        "text": "Join the Kasomi server.",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "run_command",
+        "command": "transfer calc.acovia.net 30500"
+      }
+    },
+    {
+      "label": {
+        "text": "Acovia",
+        "color": "aqua"
+      },
+      "tooltip": {
+        "text": "Join the Acovia server.",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "run_command",
+        "command": "transfer calc.acovia.net 20500"
+      }
+    }
+  ],
+  "columns": 1,
+  "exit_action": {
+    "label": {
+      "text": "Close",
+      "color": "gray"
+    },
+    "width": 120
+  }
+}

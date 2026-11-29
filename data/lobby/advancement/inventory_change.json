@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "changed": {
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "rewards": {
+    "function": "lobby:hook/clear_star_drop"
+  }
+}

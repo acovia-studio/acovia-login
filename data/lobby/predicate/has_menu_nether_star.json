@@ -1,0 +1,15 @@
+{
+    "type": "entity_properties",
+    "entity": "this", 
+    "predicate": {
+        "slots": {
+            "container.*": {
+                "components": {
+                    "custom_data": {
+                        "select_server": true
+                    }
+                }
+            }
+        }
+    }
+}
