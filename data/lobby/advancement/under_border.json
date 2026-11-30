@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "under_border": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+            "type": "location_check",
+            "predicate": {
+                "position": {
+                    "y": {
+                        "max": 32
+                    }
+                }
+            }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "lobby:hook/to_spawnpoint"
+  }
+}
