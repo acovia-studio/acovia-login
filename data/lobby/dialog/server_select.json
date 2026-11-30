@@ -18,21 +18,6 @@
   "actions": [
     {
       "label": {
-        "text": "Kasomi",
-        "color": "green"
-      },
-      "tooltip": {
-        "text": "Join the Kasomi server.",
-        "color": "gray"
-      },
-      "width": 200,
-      "action": {
-        "type": "run_command",
-        "command": "transfer calc.acovia.net 30500"
-      }
-    },
-    {
-      "label": {
         "text": "Acovia",
         "color": "aqua"
       },
@@ -43,7 +28,22 @@
       "width": 200,
       "action": {
         "type": "run_command",
-        "command": "transfer calc.acovia.net 20500"
+        "command": "trigger selected_server set 1"
+      }
+    },
+    {
+      "label": {
+        "text": "Kasomi",
+        "color": "green"
+      },
+      "tooltip": {
+        "text": "Join the Kasomi server.",
+        "color": "gray"
+      },
+      "width": 200,
+      "action": {
+        "type": "run_command",
+        "command": "trigger selected_server set 2"
       }
     }
   ],
