@@ -50,8 +50,7 @@
   "columns": 1,
   "exit_action": {
     "label": {
-      "text": "Close",
-      "color": "gray"
+      "text": "Close"
     },
     "width": 120
   }
