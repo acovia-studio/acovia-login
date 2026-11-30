@@ -1,16 +1,16 @@
 {
-    "type": "entity_properties",
-    "entity": "this",
-    "predicate": {
-        "nbt": {
-            "Item": {
-                "id": "minecraft:nether_star",
-                "components": {
-                    "minecraft:custom_data": {
-                        "select_server": true
-                    }
-                }
-            }
+  "type": "entity_properties",
+  "entity": "this",
+  "predicate": {
+    "nbt": {
+      "Item": {
+        "id": "minecraft:nether_star",
+        "components": {
+          "minecraft:custom_data": {
+            "select_server": true
+          }
         }
+      }
     }
+  }
 }

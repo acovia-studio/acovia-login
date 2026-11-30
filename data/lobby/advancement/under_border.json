@@ -4,14 +4,14 @@
       "trigger": "minecraft:tick",
       "conditions": {
         "player": {
-            "type": "location_check",
-            "predicate": {
-                "position": {
-                    "y": {
-                        "max": 32
-                    }
-                }
+          "type": "location_check",
+          "predicate": {
+            "position": {
+              "y": {
+                "max": 32
+              }
             }
+          }
         }
       }
     }
