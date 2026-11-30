@@ -13,6 +13,20 @@
         "text": "Choose a server to join.",
         "color": "gray"
       }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Acovia is a server focused on building, and its rules are pretty strict.",
+        "color": "gray"
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Kasomi is a server centered on pure survival, and its rules are more relaxed.",
+        "color": "gray"
+      }
     }
   ],
   "actions": [

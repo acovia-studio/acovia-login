@@ -3,4 +3,4 @@ schedule function lobby:cycle/clear_hook 1200
 
 advancement revoke @a[advancements={lobby:open_menu=true}] only lobby:open_menu
 advancement revoke @a[advancements={lobby:inventory_change=true}] only lobby:inventory_change
-advancement revoke @a[advancements={lobby:selected_server=true}] only lobby:inventory_change
+advancement revoke @a[advancements={lobby:selected_server=true}] only lobby:selected_server
