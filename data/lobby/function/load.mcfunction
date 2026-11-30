@@ -4,6 +4,8 @@ gamerule spawn_mobs false
 
 defaultgamemode adventure
 
+difficulty peaceful
+
 scoreboard objectives add selected_server trigger
 scoreboard objectives add star_number dummy
 
