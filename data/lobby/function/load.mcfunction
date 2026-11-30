@@ -2,6 +2,8 @@ gamerule keep_inventory true
 gamerule immediate_respawn true
 gamerule spawn_mobs false
 
+defaultgamemode adventure
+
 scoreboard objectives add selected_server trigger
 scoreboard objectives add star_number dummy
 
