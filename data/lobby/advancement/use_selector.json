@@ -1,6 +1,6 @@
 {
   "criteria": {
-    "use_star": {
+    "use_selector": {
       "trigger": "minecraft:consume_item",
       "conditions": {
         "item": {

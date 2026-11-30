@@ -1,3 +1,4 @@
 advancement revoke @s only lobby:under_border
 
-tp 0 65 0
+effect give @s slow_falling 1 0 true
+spreadplayers 0 0 0 1 false @s
