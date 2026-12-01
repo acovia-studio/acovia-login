@@ -5,6 +5,6 @@
     }
   },
   "rewards": {
-    "function": "lobby:hook/clear_star_drop"
+    "function": "lobby:hook/recover_star_menu"
   }
 }
