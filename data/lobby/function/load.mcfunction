@@ -1,6 +1,8 @@
 gamerule keep_inventory true
 gamerule immediate_respawn true
 gamerule spawn_mobs false
+gamerule send_command_feedback false
+gamerule command_block_output false
 
 defaultgamemode adventure
 
