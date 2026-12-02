@@ -17,6 +17,6 @@
     }
   },
   "rewards": {
-    "function": "lobby:hook/to_spawnpoint"
+    "function": "lobby:hook/advancement/to_spawnpoint"
   }
 }

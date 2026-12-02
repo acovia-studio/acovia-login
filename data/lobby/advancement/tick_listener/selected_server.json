@@ -17,6 +17,6 @@
     }
   },
   "rewards": {
-    "function": "lobby:hook/transfer_player"
+    "function": "lobby:hook/advancement/transfer_player"
   }
 }

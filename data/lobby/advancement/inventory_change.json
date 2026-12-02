@@ -1,10 +1,10 @@
 {
   "criteria": {
-    "changed": {
+    "inventory_change": {
       "trigger": "minecraft:inventory_changed"
     }
   },
   "rewards": {
-    "function": "lobby:hook/recover_star_menu"
+    "function": "lobby:hook/advancement/recover_star_menu"
   }
 }
