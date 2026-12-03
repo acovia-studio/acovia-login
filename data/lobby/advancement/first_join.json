@@ -5,6 +5,6 @@
     }
   },
   "rewards": {
-    "function": "lobby:hook/advancement/show_info"
+    "function": "lobby:hook/advancement/init_player"
   }
 }

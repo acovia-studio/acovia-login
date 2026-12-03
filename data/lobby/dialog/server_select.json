@@ -25,7 +25,7 @@
         "text": "A server focused on building, and its rules are pretty strict.",
         "color": "gray"
       },
-      "width": 200,
+      "width": 180,
       "action": {
         "type": "run_command",
         "command": "trigger selected_server set 1"
@@ -40,14 +40,14 @@
         "text": "A server centered on pure survival, and its rules are more relaxed.",
         "color": "gray"
       },
-      "width": 200,
+      "width": 180,
       "action": {
         "type": "run_command",
         "command": "trigger selected_server set 2"
       }
     }
   ],
-  "columns": 1,
+  "columns": 2,
   "exit_action": {
     "label": {
       "text": "Close"
