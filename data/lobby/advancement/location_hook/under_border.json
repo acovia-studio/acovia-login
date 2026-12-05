@@ -1,10 +1,10 @@
 {
   "criteria": {
     "under_border": {
-      "trigger": "minecraft:tick",
+      "trigger": "minecraft:location",
       "conditions": {
         "player": {
-          "type": "location_check",
+          "type": "minecraft:location_check",
           "predicate": {
             "position": {
               "y": {

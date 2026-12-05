@@ -28,7 +28,7 @@
       "width": 120,
       "action": {
         "type": "run_command",
-        "command": "trigger selected_server set 1"
+        "command": "trigger command_poi set 64"
       }
     },
     {
@@ -43,7 +43,7 @@
       "width": 120,
       "action": {
         "type": "run_command",
-        "command": "trigger selected_server set 2"
+        "command": "trigger command_poi set 65"
       }
     }
   ],

@@ -8,7 +8,9 @@ defaultgamemode adventure
 
 difficulty peaceful
 
-scoreboard objectives add selected_server trigger
+scoreboard objectives remove selected_server
+scoreboard objectives add command_poi trigger
+scoreboard players enable @a command_poi
 
 function lobby:cycle/clear_hook
 function lobby:cycle/ensure_menu_star
