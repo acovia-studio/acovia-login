@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:filtered",
+  "item_filter": {
+    "components": {
+      "minecraft:custom_data": {
+        "select_server_temp": true
+      }
+    }
+  },
+  "on_pass": "lobby:armed_selector"
+}

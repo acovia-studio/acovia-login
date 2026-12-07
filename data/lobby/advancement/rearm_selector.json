@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "rearm_selector": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "components": {
+              "minecraft:custom_data": {
+                "select_server_temp": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "lobby:hook/advancement/rearm_selector"
+  }
+}

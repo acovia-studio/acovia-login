@@ -1,15 +1,35 @@
 {
-  "type": "entity_properties",
-  "entity": "this",
-  "predicate": {
-    "slots": {
-      "container.0": {
-        "components": {
-          "custom_data": {
-            "select_server": true
+  "type": "any_of",
+  "terms": [
+    {
+      "type": "entity_properties",
+      "entity": "this",
+      "predicate": {
+        "slots": {
+          "container.*": {
+            "components": {
+              "custom_data": {
+                "select_server": true
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "entity_properties",
+      "entity": "this",
+      "predicate": {
+        "slots": {
+          "container.*": {
+            "components": {
+              "custom_data": {
+                "select_server_temp": true
+              }
+            }
           }
         }
       }
     }
-  }
+  ]
 }
