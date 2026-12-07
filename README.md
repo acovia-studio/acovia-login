@@ -73,7 +73,7 @@ accepts-transfers=true
 ## Other Hooks
 
 - `location_hook/under_border`: location-triggered, teleports players below Y=32 back to spawn. It is not a tick advancement.
-- `inventory_change` / `recover_star_menu`: intentional slot-0 enforcement. When slot 0 is missing a selector, `format_slot` first clears every armed/`_temp` selector from the inventory, then puts a fresh armed selector into `container.0`; nearby dropped selectors are also removed.
+- `inventory_change` / `recover_star_menu`: intentional slot-0 enforcement. Every inventory change re-runs `format_slot`, which clears every armed/`_temp` selector from the inventory and puts a fresh armed selector into `container.0`, so no other slot can keep a duplicate; nearby dropped selectors are also removed. `load` does the same for online players.
 - `rearm_selector`: `inventory_changed` hook that upgrades a `select_server_temp` copy back into the armed selector.
 - `cycle/ensure_menu_star`: low-frequency safety check every 30 ticks; it recognizes both armed and `_temp` selectors.
 - `cycle/tip`: actionbar hint every 20 ticks.
