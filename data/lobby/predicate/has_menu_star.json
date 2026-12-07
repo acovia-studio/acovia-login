@@ -6,7 +6,7 @@
       "entity": "this",
       "predicate": {
         "slots": {
-          "container.*": {
+          "container.0": {
             "components": {
               "custom_data": {
                 "select_server": true
@@ -21,7 +21,7 @@
       "entity": "this",
       "predicate": {
         "slots": {
-          "container.*": {
+          "container.0": {
             "components": {
               "custom_data": {
                 "select_server_temp": true
