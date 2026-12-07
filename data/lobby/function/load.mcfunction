@@ -8,7 +8,6 @@ defaultgamemode adventure
 
 difficulty peaceful
 
-scoreboard objectives remove selected_server
 scoreboard objectives add command_poi trigger
 scoreboard players enable @a command_poi
 
@@ -17,6 +16,3 @@ function lobby:cycle/ensure_menu_star
 function lobby:cycle/tip
 
 setworldspawn 0 65 0
-
-# 重启或 reload 后恢复未装填/旧版选择器
-function lobby:item/arm_selector
