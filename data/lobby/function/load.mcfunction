@@ -18,6 +18,5 @@ function lobby:cycle/tip
 
 setworldspawn 0 65 0
 
-# 重启或 reload 后恢复未装填/旧版选择器，并强制 0 槽只保留一个
+# 重启或 reload 后恢复未装填/旧版选择器
 function lobby:item/arm_selector
-execute as @a run function lobby:hook/format_slot
