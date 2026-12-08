@@ -16,6 +16,10 @@
           "select_server": true
         },
         "minecraft:max_stack_size": 1,
+        "minecraft:use_cooldown": {
+          "seconds": 0.5,
+          "cooldown_group": "lobby:server_selector"
+        },
         "minecraft:consumable": {
           "animation": "none",
           "sound": "minecraft:item.book.page_turn",
