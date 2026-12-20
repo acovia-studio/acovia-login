@@ -19,7 +19,7 @@
     {
       "label": {
         "text": "Acovia",
-        "color": "aqua"
+        "color": "white"
       },
       "tooltip": {
         "text": "A server focused on building, and its rules are pretty strict.",
@@ -34,7 +34,7 @@
     {
       "label": {
         "text": "Kasomi",
-        "color": "green"
+        "color": "white"
       },
       "tooltip": {
         "text": "A server centered on pure survival, and its rules are more relaxed.",
@@ -44,6 +44,36 @@
       "action": {
         "type": "run_command",
         "command": "trigger command_poi set 65"
+      }
+    },
+    {
+      "label": {
+        "text": "Create",
+        "color": "white"
+      },
+      "tooltip": {
+        "text": "A server focused on Create.",
+        "color": "gray"
+      },
+      "width": 120,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 66"
+      }
+    },
+    {
+      "label": {
+        "text": "Login:Currently",
+        "color": "gray"
+      },
+      "tooltip": {
+        "text": "You are currently on this server.",
+        "color": "gray"
+      },
+      "width": 120,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 67"
       }
     }
   ],

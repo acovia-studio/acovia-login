@@ -26,7 +26,7 @@ Each feature owns a block of 32 values.
 |---:|---|---|
 | `0..31` | Player state | `0` new; `1` initialized; `2..31` reserved |
 | `32..63` | Menu | reserved |
-| `64..95` | Server transfer | `64` Acovia; `65` Kasomi; `66..95` reserved |
+| `64..95` | Server transfer | `64` Acovia; `65` Kasomi; `66` Create; `67` Login; `68..95` reserved |
 | `96..127` | Future | reserved |
 
 ### Handlers
@@ -36,7 +36,9 @@ Each feature owns a block of 32 values.
 | `0` | `initialize_player` |
 | `64` | `switch_to_acovia` |
 | `65` | `switch_to_kasomi` |
-| `2..31`, `32..63`, `66..127` | `reserved_state` |
+| `66` | `switch_to_create` |
+| `67` | `switch_to_login` |
+| `2..31`, `32..63`, `68..127` | `reserved_state` |
 
 `1` is the steady initialized state. Every other value is a one-shot hook and resets to `1` after its command function.
 
@@ -58,7 +60,7 @@ Right-click behavior:
 2. `use_remainder` replaces the used star with a `select_server_temp` copy.
 3. The `inventory_changed` hook applies `lobby:rearm_selector` and restores the armed selector in the same tick.
 
-The server buttons use `trigger command_poi set 64/65`. The transfer commands require:
+The server buttons use `trigger command_poi set 64/65/66/67`; `67` maps to `lobby:poi_command/switch_to_login`, which resets the trigger state and shows an actionbar notice for the **Login:Currently** button. The transfer commands require:
 
 ```properties
 function-permission-level=3
